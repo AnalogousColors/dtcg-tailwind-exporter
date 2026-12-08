@@ -1,0 +1,35 @@
+{
+  "name": "@analogouscolor/dtcg-tailwind-exporter",
+  "version": "1.0.0",
+  "description": "Zero-dependency W3C DTCG 1.0 JSON, Tailwind CSS v4 @theme OKLCH, Material 3 (Compose/Flutter), SVG Specimen Card, and Adobe Swatch Exchange (.ASE) exporter.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./dtcg": "./src/dtcgExporter.ts",
+    "./m3": "./src/m3TokenExporter.ts",
+    "./specimen": "./src/specimenExporter.ts",
+    "./ase": "./src/aseExporter.ts"
+  },
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "dtcg",
+    "design-tokens",
+    "tailwind-v4",
+    "oklch",
+    "adobe-ase",
+    "material-3",
+    "jetpack-compose",
+    "flutter"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AnalogousColors/dtcg-tailwind-exporter.git"
+  },
+  "homepage": "https://analogouscolor.com/palette-exporter"
+}

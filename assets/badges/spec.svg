@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="299" height="26" viewBox="0 0 299 26" role="img" aria-label="Formats: DTCG · Tailwind v4 · ASE · M3">
+  <rect x="0.5" y="0.5" width="298" height="25" rx="6" fill="#09090b" stroke="#27272a"/>
+  <path d="M70.4 1 H293 A5 5 0 0 1 298 6 V20 A5 5 0 0 1 293 25 H70.4 Z" fill="#0284c7"/>
+  
+  <text x="35.2" y="16.5" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">Formats</text>
+  <text x="184.8" y="16.5" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">DTCG · Tailwind v4 · ASE · M3</text>
+</svg>
